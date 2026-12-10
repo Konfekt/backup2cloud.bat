@@ -1,36 +1,42 @@
 # General Temporary Data
--p *.bak
--p *.bkp
+*.bak
+*.bkp
 
--p *.swp
+*.swp
 
--p *.tmp
--p tmp/
--p temp/
+*.tmp
+tmp/
+temp/
 
--p cache/
+cache/
 
 # Logs
 
--p *.log
--p log/
--p logs/
+*.log
+log/
+logs/
 
 # Office Temp Data
--p ~$*
+~$*
 
 # Sensitive Data
 /AppData/Roaming/Thunderbird/Profiles/*/cert8.db
+/AppData/Roaming/Thunderbird/Profiles/*/cert9.db
 /AppData/Roaming/Thunderbird/Profiles/*/key3.db
+/AppData/Roaming/Thunderbird/Profiles/*/key4.db
 /AppData/Roaming/Thunderbird/Profiles/*/signons.sqlite
 /AppData/Roaming/Thunderbird/Profiles/*/logins.json
 
-/AppData/Roaming/mozilla/Firefox/Profiles/*/logins.json
-/AppData/Roaming/mozilla/Firefox/Profiles/*/cert8.db
-/AppData/Roaming/mozilla/Firefox/Profiles/*/key3.db
+/AppData/Roaming/[Mm]ozilla/Firefox/Profiles/*/logins.json
+/AppData/Roaming/[Mm]ozilla/Firefox/Profiles/*/cert8.db
+/AppData/Roaming/[Mm]ozilla/Firefox/Profiles/*/key3.db
+/AppData/Roaming/[Mm]ozilla/Firefox/Profiles/*/cert9.db
+/AppData/Roaming/[Mm]ozilla/Firefox/Profiles/*/key4.db
 
-/AppData/Local/Chromium/User Data/Profile [1-9]/Login Data/
+/AppData/Local/Chromium/User Data/Profile [1-9]/Login Data
 /AppData/Local/Chromium/User Data/Profile [1-9]/Login Data-journal
+/AppData/Local/Chromium/User Data/Default/Login Data
+/AppData/Local/Chromium/User Data/Default/Login Data-journal
 
 /AppData/Roaming/Ditto/*.db
 /AppData/Roaming/Microsoft/Credentials/
@@ -40,12 +46,11 @@
 
 /Application Data/GoldenDict/index/
 
-/AppData/Roaming/mozilla/Firefox/Crash Reports/
-/AppData/Roaming/mozilla/Firefox/Profiles/*/crashes/
-/AppData/Roaming/mozilla/Firefox/Profiles/*/datareporting/
+/AppData/Roaming/[Mm]ozilla/Firefox/Crash Reports/
+/AppData/Roaming/[Mm]ozilla/Firefox/Profiles/*/crashes/
+/AppData/Roaming/[Mm]ozilla/Firefox/Profiles/*/datareporting/
 /AppData/Roaming/Thunderbird/Crash Reports/
 /AppData/Roaming/Thunderbird/Profiles/*/crashes/
 
-/AppData/Local/Chromium/User Data/Profile 1/Extensions/
 /AppData/Local/Chromium/User Data/Profile [1-9]/*/
 
